@@ -95,7 +95,7 @@ A digital agriculture concept designed to help farmers make informed crop-relate
 
 **Technologies:** HTML, CSS, JavaScript, Bootstrap, APIs and Firebase.
 
-🔗 [View Project](https://surajlg2025.github.io/Sahifasal/)
+🔗 [View Project](https://surajlg2025.github.io/New-project/)
 
 ### 2. Personal Portfolio Website
 
@@ -148,21 +148,7 @@ Every update pushed to the configured GitHub Pages publishing source can be publ
 
 ---
 
-## 🎯 Future Improvements
 
-I continuously work on improving this portfolio as I learn new technologies.
-
-Planned enhancements include:
-
-- More advanced JavaScript interactions.
-- Additional real-world projects.
-- AI-powered features and integrations.
-- Cloud deployment using AWS.
-- Docker containerisation.
-- Automated CI/CD pipelines.
-- Cloud infrastructure and Kubernetes exploration.
-
----
 
 ## ⭐ Support
 
