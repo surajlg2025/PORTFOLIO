@@ -1,0 +1,13 @@
+.git
+.github
+.vscode
+.gitignore
+.dockerignore
+Dockerfile
+README.md
+.env
+.env.*
+*.pem
+*.key
+*.tar
+*.log
